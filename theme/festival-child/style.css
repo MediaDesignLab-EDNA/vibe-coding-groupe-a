@@ -7,6 +7,17 @@ Text Domain: festival-child
 */
 
 /* Styles complémentaires. Les couleurs et typographies sont dans theme.json. */
+@import url('https://fonts.googleapis.com/css2?family=Pompiere&display=swap');
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.wp-block-heading {
+  font-family: 'Pompiere', sans-serif;
+}
 
 :where(a, button, input, select, textarea):focus-visible {
   outline: 3px solid var(--wp--preset--color--accent);
