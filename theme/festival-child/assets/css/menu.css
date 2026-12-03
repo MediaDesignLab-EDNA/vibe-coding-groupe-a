@@ -26,6 +26,17 @@
   gap: 2em;
 }
 
+/* Met en évidence la page courante dans le menu. */
+.wp-block-navigation .current-menu-item > a,
+.wp-block-navigation .current_page_item > a,
+.wp-block-navigation a[aria-current="page"] {
+  color: var(--wp--preset--color--accent);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+
 /* Sur mobile, utiliser le menu responsive natif pour éviter le débordement horizontal. */
 @media (max-width: 781px) {
   .wp-block-navigation__responsive-container-open {
