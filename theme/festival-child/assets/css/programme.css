@@ -1,7 +1,14 @@
-/* Programme : les horaires restent lisibles tout en mettant les noms des artistes en avant. */
+/* Programme : les horaires ressortent dans une carte lisible. */
 .programme .horaire {
+  display: inline-block;
+  min-width: 5.25rem;
+  margin-right: .35rem;
+  padding: .25rem .55rem;
+  border: 1px solid color-mix(in srgb, var(--wp--preset--color--contrast) 35%, transparent);
+  border-radius: .35rem;
+  background: color-mix(in srgb, var(--wp--preset--color--contrast) 10%, var(--wp--preset--color--base));
   color: var(--wp--preset--color--contrast);
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .programme h3 {
