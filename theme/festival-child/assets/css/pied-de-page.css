@@ -1,19 +1,36 @@
-/* Pied de page : la liste des pages sur une ligne. */
-.pied-de-page .wp-block-page-list {
+/* Pied de page : hiérarchie plus lisible et espacement aéré. */
+.pied-de-page {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.5em 1.5em;
-  list-style: none;
-  padding: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
 }
 
-.pied-de-page .wp-block-page-list a {
-  color: var(--wp--preset--color--contrast);
+.pied-de-page .wp-block-site-title {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.1;
+}
+
+.pied-de-page .footer-back-to-top {
+  margin: 0;
+}
+
+.pied-de-page .footer-back-to-top .wp-block-button__link {
+  border-radius: 999px;
+  background-color: var(--wp--preset--color--accent);
+  color: var(--wp--preset--color--base);
+  padding: 0.75em 1.25em;
   text-decoration: none;
 }
 
-/* Le dernier lien (Infos pratiques) est mis en avant. */
-.pied-de-page .wp-block-page-list li:last-child a {
-  color: var(--wp--preset--color--accent);
-  font-weight: 700;
+.pied-de-page .footer-back-to-top .wp-block-button__link:hover {
+  filter: brightness(1.08);
+}
+
+.pied-de-page > .wp-block-paragraph {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.5;
 }
